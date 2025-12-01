@@ -19,3 +19,8 @@ class EventController:
 
     def get_all_interests(self):
         return self.interest_storage.load_interests()
+
+
+
+
+

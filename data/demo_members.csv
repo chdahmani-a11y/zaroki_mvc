@@ -1,0 +1,2 @@
+student_id;family_name;first_name;email;phone;address;join_date;subscription_status;skills;interests
+999;DAHMANI;Chahira;shahiradahmani@gmail.com;05525355;Rue 150;09/22/2020;paid;"Python;Flask";

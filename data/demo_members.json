@@ -1,0 +1,26 @@
+[
+  {
+    "student_id": "999",
+    "family_name": "DAHMANI",
+    "first_name": "Chahira",
+    "email": "shahiradahmani@gmail.com",
+    "phone": "05525355",
+    "address": "Rue 150",
+    "join_date": "09/22/2020",
+    "subscription_status": "paid",
+    "skills": "Python;Flask",
+    "interests": ""
+  },
+  {
+    "student_id": "999",
+    "family_name": "DAHMANI",
+    "first_name": "Chahira",
+    "email": "shahiradahmani@gmail.com",
+    "phone": "05525355",
+    "address": "Rue 150",
+    "join_date": "09/22/2020",
+    "subscription_status": "paid",
+    "skills": "Python;Flask",
+    "interests": ""
+  }
+]

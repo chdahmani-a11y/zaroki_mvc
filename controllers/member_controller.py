@@ -74,3 +74,10 @@ class MemberController:
             if write_header:
                 writer.writeheader()
             writer.writerow(data)
+
+
+
+def add_member_web(self, data):
+    members = self.storage.load_members()
+    members.append(Member(**data))
+    self.storage.save_members(members)
